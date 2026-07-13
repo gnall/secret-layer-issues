@@ -1,0 +1,32 @@
+name: "\U0001F4A1 Feature request"
+description: Suggest a new feature or an improvement to secretlayer.org.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the idea! Please check the [existing issues](https://github.com/gnall/secret-layer-issues/issues?q=is%3Aissue)
+        to see if someone has already suggested it — if so, add a 👍 or a comment instead of opening a new one.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Describe the need or frustration behind the request.
+      placeholder: I often want to filter drops by year, but there's no way to do that.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: What would you like to see?
+      description: Describe the feature or change you'd like.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives or extra context
+      description: Anything else that helps explain the idea — examples, mockups, similar sites, etc.
+    validations:
+      required: false

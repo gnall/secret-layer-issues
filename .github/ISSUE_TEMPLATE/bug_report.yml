@@ -1,0 +1,70 @@
+name: "\U0001F41B Bug report"
+description: Something on secretlayer.org is broken or not working as expected.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug! The more detail you give, the faster it can be fixed.
+        Please search the [existing issues](https://github.com/gnall/secret-layer-issues/issues?q=is%3Aissue) first to avoid duplicates.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the problem clearly. What did you see?
+      placeholder: When I search for "Sol Ring", the page shows no results even though it exists.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the exact steps so the issue can be reproduced.
+      placeholder: |
+        1. Go to https://secretlayer.org/
+        2. Click "Search by card"
+        3. Type "Sol Ring"
+        4. See error
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+      placeholder: I expected to see the Secret Lair printings of Sol Ring.
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Page or link
+      description: If possible, paste the exact URL where the problem happens (the share link from a drop or card works great).
+      placeholder: https://secretlayer.org/...
+    validations:
+      required: false
+  - type: dropdown
+    id: device
+    attributes:
+      label: Device
+      options:
+        - Desktop
+        - Mobile
+        - Tablet
+        - Other
+    validations:
+      required: false
+  - type: input
+    id: browser
+    attributes:
+      label: Browser
+      placeholder: e.g. Chrome 126, Safari 17, Firefox 128
+    validations:
+      required: false
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: If it helps, drag and drop screenshots here.
+    validations:
+      required: false

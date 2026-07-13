@@ -1,0 +1,62 @@
+name: "\U0001F4C7 Card or drop data correction"
+description: A card, drop, or price shows the wrong information, or is missing entirely.
+title: "[Data]: "
+labels: ["data"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this if the information shown is wrong or missing — for example a card is in the wrong drop,
+        a drop is missing cards, or a price looks off. Card and drop data comes from
+        [Scryfall](https://scryfall.com), so some issues may need to be fixed there first.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of correction is this?
+      options:
+        - Card is in the wrong drop
+        - Card is missing
+        - Drop is missing or incomplete
+        - Wrong price
+        - Wrong image or art
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: card-name
+    attributes:
+      label: Card name and/or collector number
+      placeholder: e.g. Three Visits (CMR) 261
+    validations:
+      required: false
+  - type: input
+    id: drop-name
+    attributes:
+      label: Drop / collection name
+      placeholder: e.g. Secret Lair x The Walking Dead
+    validations:
+      required: false
+  - type: textarea
+    id: whats-wrong
+    attributes:
+      label: What is wrong, and what should it be?
+      description: Tell us what the site currently shows and what the correct information is.
+      placeholder: |
+        The site lists this card under Drop X, but it actually came from Drop Y.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source (optional)
+      description: A link that backs up the correct information (Scryfall, the Secret Lair store, etc.).
+      placeholder: https://scryfall.com/...
+    validations:
+      required: false
+  - type: input
+    id: url
+    attributes:
+      label: Page or link on the site
+      placeholder: https://secretlayer.org/...
+    validations:
+      required: false

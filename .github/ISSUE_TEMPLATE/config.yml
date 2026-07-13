@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Secret Layer website
+    url: https://secretlayer.org/
+    about: Visit the site this tracker is for.
+  - name: Question or general discussion
+    url: https://github.com/gnall/secret-layer-issues/discussions
+    about: Not a bug or request? Ask a question or start a discussion here.
